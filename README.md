@@ -65,7 +65,7 @@ These findings demonstrate the principle of natural selection under the assumpti
 
 ## Explore the Research Project
 
-[View the complete ResistLab research notebook](ResistLab_V1%202.ipynb)
+[View the complete ResistLab research notebook](ResistLab_V1.ipynb)
 
 The notebook contains the scientific background, Python code, experiments, graphs, results and conclusions.
 
