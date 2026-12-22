@@ -68,6 +68,8 @@ These findings demonstrate the principle of natural selection under the assumpti
 
 [View the complete ResistLab research notebook](ResistLab_V1.ipynb)
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/VedikaScienceLab/ResistLab/blob/main/ResistLab_V1.ipynb)
+
 The notebook contains the scientific background, Python code, experiments, graphs, results and conclusions.
 
 ## How to Use the Simulator
