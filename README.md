@@ -58,6 +58,7 @@ The final simulator was tested using an initial resistance of 5% over five simul
 | 0% | 4,996 | 251 | 5.02% |
 | 50% | 1,793 | 1,127 | 62.86% |
 | 90% | 1,367 | 1,367 | 100% |
+<img width="1305" height="815" alt="IMG_6197" src="https://github.com/user-attachments/assets/8f02cc3c-6b7a-4e32-a886-c872e447450c" />
 
 Within the model, increasing the antibiotic kill rate reduced the total bacterial population across the tested conditions but increased the proportion of resistant bacteria.
 
